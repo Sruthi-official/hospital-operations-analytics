@@ -1,0 +1,7 @@
+# Power BI working file (stays on my computer)
+*.pbix
+# Raw data (has names and addresses)
+Hospital+Patient+Records/
+# Temporary files
+~$*
+*.tmp
