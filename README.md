@@ -73,3 +73,7 @@ hospital-operations-analytics/
 
 ## Disclaimer
 This project uses synthetic healthcare data for educational and portfolio purposes. It does not represent actual patient records or real hospital performance.
+## Progress
+- Day 1: Requirements document and mockups
+- Day 2: Data preparation and data model
+- Day 3: Exploratory worksheets and calculated fields
